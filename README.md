@@ -1,4 +1,4 @@
-# Dashboard-Inaugura-o
+# Dashboard-Inauguracao
 Automação de Tarefa
 
 
